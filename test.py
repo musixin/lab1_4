@@ -19,5 +19,5 @@ def main():
     print("\nТестирование завершено.")
 
 
-if name == "main":
+if __name__ == "__main__":
     main()
